@@ -1163,7 +1163,7 @@ try {DateRestrictLink(document.getElementById("LAB8Kraw"), "21 November 2026", "
 try {DateRestrictLink(document.getElementById("LAB9Proj"), "24 November 2026", "https://uoeids.github.io/labs/lab-09/lab-09.html");} catch { };
 
 // lab 9 & 10 - Project weeks
-try {DateRestrictLink(document.getElementById("projectEND"), "04 December 2026", "/assessments.en/project");} catch { };
+try {DateRestrictLink(document.getElementById("projectEND"), "30 November 2026", "/assessments.en/project");} catch { };
 // try {document.getElementById('projectEND').href = "/assessments/project";} catch { };
 
 
