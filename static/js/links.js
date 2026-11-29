@@ -941,12 +941,12 @@ try {DateRestrictLink(document.getElementById("GHL20"), "22 November 2026", "htt
 //try {DateRestrictLink(document.getElementById("MHL20"), "24 November 2023", "https://echo360.org.uk/lesson/G_efe2d84a-4230-499d-9c17-c921a3e3494b_72dbeb50-863a-4fc5-8c6b-8f0be8a5ce6e_2022-11-24T10:00:00.000_2022-11-24T10:55:00.000/classroom#sortDirection=desc");} catch { };
 
 // week 11 lecture 20/21
-try {DateRestrictLink(document.getElementById("lecture21"), "30 November 2026", "https://uoeids.github.io/slides/w11-L21/w11-L21.html");} catch { };
-try {DateRestrictLink(document.getElementById("GHL21"), "30 November 2026", "https://github.com/uoeIDS/uoeIDS.github.io/tree/main/slides/w11-L21");} catch { };
+try {DateRestrictLink(document.getElementById("lecture21"), "29 November 2026", "https://uoeids.github.io/slides/w11-L21/w11-L21.html");} catch { };
+try {DateRestrictLink(document.getElementById("GHL21"), "29 November 2026", "https://github.com/uoeIDS/uoeIDS.github.io/tree/main/slides/w11-L21");} catch { };
 //try {DateRestrictLink(document.getElementById("MHL21"), "29 November 2023", "https://echo360.org.uk/lesson/6d262012-b0f7-4e4f-9d48-51a0ed3b1dc7/classroom#sortDirection=desc");} catch { };
 
-try {DateRestrictLink(document.getElementById("lecture22"), "30 November 2026", "https://uoeids.github.io/slides/w11-L22/w11-L22.html");} catch { };
-try {DateRestrictLink(document.getElementById("GHL22"), "30 November 2026", "https://github.com/uoeIDS/uoeIDS.github.io/tree/main/slides/w11-L22");} catch { };
+try {DateRestrictLink(document.getElementById("lecture22"), "29 November 2026", "https://uoeids.github.io/slides/w11-L22/w11-L22.html");} catch { };
+try {DateRestrictLink(document.getElementById("GHL22"), "29 November 2026", "https://github.com/uoeIDS/uoeIDS.github.io/tree/main/slides/w11-L22");} catch { };
 //try {DateRestrictLink(document.getElementById("MHL22"), "01 December 2023", "/error");} catch { };
 
 
